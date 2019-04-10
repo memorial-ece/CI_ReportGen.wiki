@@ -81,7 +81,7 @@ As long as the whitelist key matches closely to the column name in the indicator
 
 ## histogram_by_cohort() examples
 
-Run the histogram generator across all programs:
+### Run the histogram generator across all programs:
 ```python
 >> import procedures
 >> procedures.histogram_by_cohort()
@@ -92,13 +92,13 @@ OR
 >> histogram_by_cohort
 ```
 
-Run the histogram generator across one program:
+### Run the histogram generator across one program:
 ```python
 >> import procedures
 >> procedures.histogram_by_cohort(programs=['ENCM'])
 ```
 
-Run the histogram generator across multiple programs:
+### Run the histogram generator across multiple programs:
 ```python
 >> import procedures
 >> procedures.histogram_by_cohort(programs=['ENCM', 'ENEL'])
