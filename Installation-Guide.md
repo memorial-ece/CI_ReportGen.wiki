@@ -14,9 +14,34 @@ The project uses the following dependencies:
 The project stores indicator data and grades separate from this project. Currently, everything needed to run the project is on the Continuous Improvement Alfresco page. Download the folder called "CI_ReportGen Resources" and replace the CI_ReportGen empty folder with this project. Your directory should look like so:
 ```
 (Main folder, name it whatever you like)
-    CI_ReportGen
-    Grades
-    Indicators
+  CI_ReportGen
+    ...
+  Grades
+    Core
+      ...
+    Co-op
+      ...
+    ECE
+      ...
+    ENCM
+      ...
+    ENCV
+      ...
+    ENEL
+      ...
+    ENMC
+      ...
+    ENPR
+      ...
+    ONAE
+      ...
+  Indicators
+    ENCV Indicators.xlsx
+    ENCM Indicators.xlsx
+    ENEL Indicators.xlsx
+    ENMC Indicators.xlsx
+    ENPR Indicators.xlsx
+    ONAE Indicators.xlsx
 ```
 The program will create output directories as required.
 
