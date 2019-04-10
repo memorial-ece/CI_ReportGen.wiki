@@ -104,7 +104,7 @@ OR
 >> procedures.histogram_by_cohort(programs=['ENCM', 'ENEL'])
 ```
 
-Run the histogram generator using an indicator whitelist:
+### Run the histogram generator using an indicator whitelist:
 ```python
 >> import procedures
 >> procedures.histogram_by_cohort(whitelist={'Indicator': ['KB', 'PA']})
