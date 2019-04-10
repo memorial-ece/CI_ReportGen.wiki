@@ -5,7 +5,7 @@ The project was built on Python 3. The most recent version of Python can be foun
 # Dependencies
 
 The project uses the following dependencies:
-* Orca (see [https://github.com/plotly/orca])
+* Orca (see https://github.com/plotly/orca)
 * Plotly (`pip install plotly`)
 * NumPy (`pip install numpy`)
 * Pandas (`pip install pandas`)
