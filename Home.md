@@ -4,4 +4,8 @@ This wiki will provide information on how to get the project running and documen
 
 * [[Installation Guide]]
 * [[How it Works: a Brief Overview]]
+* [[External File Setup]]
+  * [[Grade Sheets]]
+  * [[Indicator Lookup Tables]]
+  * [[Unique Courses]]
 * [[Classes and Objects]]
