@@ -1,1 +1,1 @@
-The project generates reports automatically from files stored outside of it to avoid potential leaks of confidential data. To see the directory setup, review the [Brief Overview](https://github.com/memorial-ece/CI_ReportGen/wiki/How-it-Works:-a-Brief-Overview)
+The project generates reports automatically from files stored outside of it to avoid potential leaks of confidential data. To see the directory setup, review the [brief overview file setup](https://github.com/memorial-ece/CI_ReportGen/wiki/How-it-Works:-a-Brief-Overview#file-setup)
