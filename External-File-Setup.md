@@ -31,7 +31,7 @@ In general, the program file search follows this priority:
 
 The column names in the files correspond to either **academic year and semester** (i.e. 201701) or **cohort** (i.e. 2022), depending on the data. A "cohort" is another way of saying a "graduating class." For example, when we talk about the 2022 cohort, we are talking about the graduating class of 2022.
 
-In some cases, the [[Unique Course Table]] may need to be updated. For more information, follow that link.
+In some cases, the [Unique Course Table](#the-unique-course-table) may need to be updated. For more information, follow that link.
 
 
 ### Academic Year and Semester Notation - Review
@@ -54,3 +54,7 @@ The notation can get tricky when dealing with the Winter and Spring semesters, a
 
 
 # The Indicator Lookup Tables
+
+
+
+# The Unique Course Table
