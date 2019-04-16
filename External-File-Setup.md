@@ -94,9 +94,9 @@ The notation can get tricky when dealing with the Winter and Spring semesters, a
 
 # The Indicator Lookup Tables
 
-The program uses the indicator data in its lookup tables to generate reports. In the folder called `Indicators`, these tables exist as Excel spreadsheets with naming conventions like `{program} Indicators` (example: `ENCM Indicators`). It looks something like this:
+The program uses the indicator data in its lookup tables to generate reports. In the folder called `Indicators`, these tables exist as Excel spreadsheets with naming conventions like `{program} Indicators` (example: `ENCM Indicators`). See the following screenshot:
 
-| Graduate Attribute | Indicator # | Indicator Description | Course # | Course Title | Method of Assessment | Level | Bins | Notes |
+
 
 
 
