@@ -72,7 +72,7 @@ As there is not much difference between academic year labelling and cohort label
 
 Anyways, now that you have the grade file open, you can insert your grades as a new column or append them where appropriate. Be sure that you indicated no data entries as -1 and that the grades are from 0 to 100. The report generator complains when it encounters characters and will plot things strangely if the grades are not in the proper form.
 
-### Academic Year and Semester Notation - Review
+### Academic Year and Semester Notation
 
 As a refresher on academic year and semester notation:
 - The numbers are 6 digits (examples: 201701, 201602, 201803)
