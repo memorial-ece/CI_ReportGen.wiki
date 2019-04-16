@@ -15,7 +15,7 @@ The files should be saved in their respective program directories to ensure that
 - ECE: A directory specifically for non-separated ECE data
 
 In general, the program file search follows this priority:
-- Program directory (i.e. ENCV, ENCM, etc.)
+- Program (i.e. ENCV, ENCM, etc.)
 - Core
 - Co-op
 - ECE
