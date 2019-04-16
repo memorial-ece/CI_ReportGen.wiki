@@ -31,6 +31,7 @@ The column names in the files correspond to either academic year and semester or
     - 01 means Fall
     - 02 means Winter
     - 03 means Spring
+
 The notation can get tricky when dealing with the Winter and Spring semesters, and is easiest to explain with examples.
 - 201701 is Fall 2017
 - 201702 is Winter 2018
