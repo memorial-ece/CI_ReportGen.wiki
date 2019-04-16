@@ -29,12 +29,12 @@ In general, the program file search follows this priority:
 
 ## What to Put in Them
 
-The column names in the files correspond to either [academic year and semester](###Academic-Year-and-Semester-Notation) (i.e. 201701) or cohort (i.e. 2022), depending on the data. A "cohort" is another way of saying a "graduating class." For example, when we talk about the 2022 cohort, we are talking about the graduating class of 2022.
+The column names in the files correspond to either **academic year and semester** (i.e. 201701) or **cohort** (i.e. 2022), depending on the data. A "cohort" is another way of saying a "graduating class." For example, when we talk about the 2022 cohort, we are talking about the graduating class of 2022.
 
 In some cases, the [[Unique Course Table]] may need to be updated. For more information, follow that link.
 
 
-### Academic Year and Semester Notation
+### Academic Year and Semester Notation - Review
 As a refresher on academic year and semester notation:
 - The numbers are 6 digits (examples: 201701, 201602, 201803)
   - The first 4 numbers correspond to the start of the academic year, which is always noted by when the Fall semester started up.
