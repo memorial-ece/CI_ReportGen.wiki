@@ -7,7 +7,7 @@ The project generates reports automatically from files stored outside of it to a
 
 ## Naming Conventions
 
-The grade files are Excel spreadsheets with specific naming conventions. The program will run a search for a file name containing "{Course #} {Assessment Type}," where the course number and assessment type have to be next to each other and the rest is arbitrary. For example, you can add other things to the file name indicating any quirks about it such as "MATH 1001 Grades - ENCV.xlsx" to indicate that the file contains civil grades. The only file naming requirements are:
+The grade files are Excel spreadsheets with specific naming conventions. The program will run a search for a .xlsx file name containing "{Course #} {Assessment Type}," where the course number and assessment type have to be next to each other and the rest is arbitrary. For example, you can add other things to the file name indicating any quirks about it such as "MATH 1001 Grades - ENCV.xlsx" to indicate that the file contains civil grades. The only file naming requirements are:
 - They must start with the course number
 - The assessment type must be directly after the course number
 - They must be Excel files (have .xlsx file extension)
@@ -29,12 +29,48 @@ In general, the program file search follows this priority:
 
 ## What to Put in Them
 
-The column names in the files correspond to either **academic year and semester** (i.e. 201701) or **cohort** (i.e. 2022), depending on the data. A "cohort" is another way of saying a "graduating class." For example, when we talk about the 2022 cohort, we are talking about the graduating class of 2022.
+The column names in the files correspond to either [academic year and semester](#academic-year-and-semester-notation-review) (i.e. 201701), academic year (i.e. 2017) or **cohort** (i.e. 2022), depending on the data. A "cohort" is another way of saying a "graduating class." For example, when we talk about the 2022 cohort, we are talking about the graduating class of 2022. The semester in academic year and semester notation labelling is mostly there for organizational purposes, and the program doesn't really use it. Hence, it's not that important.
 
 In some cases, the [Unique Course Table](#the-unique-course-table) may need to be updated. For more information, follow that link.
 
 
+### Example
+
+Assume that you are collecting data for the ENGI `1020 Course Grade` for Fall 2018. Assuming that your data is not separated (i.e. no program mapping for the students in the grades), you open the `Core` directory in `Grades` and look for an Excel file containing at least `ENGI 1020 Course Grade`. As this course can have grade separation, a more appropriate name for the full file would be something like `ENGI 1020 Course Grade - Core`, but don't worry about that too much. As long as there is only one file containing the assessment data, the program won't skip any. You can add some stuff to the end of the file name if you want.
+- If your data was separated, check the corresponding program directory (i.e. if you are trying to save data for ENCM grades, check the `ENCM` folder)
+
+When opening the file, you should be greeted with something that's organized like this if the columns are labelled by Academic Year and Semester Notation:
+
+| 201701 | 201702 | 201703 | 201801 |
+| ------ | ------ | ------ | ------ |
+|   83   |   76   |   65   |   99   |
+|   67   |   100  |   55   |   65   |
+|   70   |   -1   |   95   |   65   |
+|   ...  |   ...  |   ...  |   ...  | 
+
+Or like this if the columns are labelled just using Academic Year:
+
+|  2017  |  2018  |  2019  |  2020  |
+| ------ | ------ | ------ | ------ |
+|   83   |   76   |   65   |   99   |
+|   67   |   100  |   55   |   65   |
+|   70   |   -1   |   95   |   65   |
+|   ...  |   ...  |   ...  |   ...  | 
+
+Or like this if the columns are labelled by Cohort:
+
+|  2019  |  2020  |  2021  |  2022  |
+| ------ | ------ | ------ | ------ |
+|   83   |   76   |   65   |   99   |
+|   67   |   100  |   55   |   65   |
+|   70   |   -1   |   95   |   65   |
+|   ...  |   ...  |   ...  |   ...  | 
+
+As there is not much difference between academic year labelling and cohort labelling, it helps to add what you are using to the file name. The standard convention so far is to assume everything is based on academic year unless labelled otherwise, or to use judgement. You can also use the [Unique Course Table](#the-unique-course-table) to determine how the grades are organized.
+
+
 ### Academic Year and Semester Notation - Review
+
 As a refresher on academic year and semester notation:
 - The numbers are 6 digits (examples: 201701, 201602, 201803)
   - The first 4 numbers correspond to the start of the academic year, which is always noted by when the Fall semester started up.
@@ -58,3 +94,5 @@ The notation can get tricky when dealing with the Winter and Spring semesters, a
 
 
 # The Unique Course Table
+
+Some courses have unique term offerings 
