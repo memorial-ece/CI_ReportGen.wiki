@@ -96,7 +96,21 @@ The notation can get tricky when dealing with the Winter and Spring semesters, a
 
 The program uses the indicator data in its lookup tables to generate reports. In the folder called `Indicators`, these tables exist as Excel spreadsheets with naming conventions like `{program} Indicators` (example: `ENCM Indicators`). See the following screenshot:
 
+![alt text](https://raw.githubusercontent.com/memorial-ece/CI_ReportGen/master/wiki-resources/lookup-table-screenshot.png "Indicator Lookup Table Screenshot")
 
+The spreadsheet has the following columns:
+
+| Graduate Attribute | The Graduate Attribute (or GA) mapping to the indicator in its row |
+| Indicator # | The shorthand notation for the indicator, such as KB.3 or LL.1 |
+| Indicator Description | The description of the indicator |
+| Course # | The course number, such as ENGI 3891 or ENGI 1010 |
+| Course Title | The full title of the course |
+| Method of Assessment | The name of the assessment tool being used to assess the indicator. Be as specific as possible to avoid any plotting errors |
+| Level | The level of the indicator, being Introduced, Developed or Applied/Advanced |
+| Bins | The comma-separated tops of the bins. Make sure the bins are numbers as the program can't handle them otherwise |
+| Notes | Any notes about the indicator. Meant for people - the program doesn't use it |
+
+Keep the lookup tables up-to-date to ensure that it plots indicator data in the most accurate way possible.
 
 
 
