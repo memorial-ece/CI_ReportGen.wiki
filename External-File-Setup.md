@@ -2,6 +2,22 @@ The project generates reports automatically from files stored outside of it to a
 
 
 
+Table of Contents
+=================
+
+   * [The Grade Files](#the-grade-files)
+      * [Naming Conventions](#naming-conventions)
+      * [Where to Put Them](#where-to-put-them)
+      * [What to Put in Them](#what-to-put-in-them)
+         * [Example](#example)
+         * [Academic Year and Semester Notation Review](#academic-year-and-semester-notation-review)
+   * [The Indicator Lookup Tables](#the-indicator-lookup-tables)
+   * [The Unique Course Table](#the-unique-course-table)
+
+Created by [gh-md-toc](https://github.com/ekalinin/github-markdown-toc)
+
+
+
 # The Grade Files
 
 
