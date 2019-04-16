@@ -1,6 +1,6 @@
 The project generates reports automatically from files stored outside of it to avoid potential leaks of confidential data. To see the directory setup, review the [brief overview file setup](https://github.com/memorial-ece/CI_ReportGen/wiki/How-it-Works:-a-Brief-Overview#file-setup). This page will focus more on how to set up each file and where to put them in the Grades directory.
 
-
+[[_TOC_]]
 
 # The Grade Files
 
@@ -98,4 +98,15 @@ The notation can get tricky when dealing with the Winter and Spring semesters, a
 
 # The Unique Course Table
 
-Some courses have unique term offerings 
+Some courses have unique term offerings that do not follow standard naming conventions. For example, ENGI **3**424 is offered to students in term 3 of their program. That term can be determined from that first number. However, for courses such as CHEM **1**051, the pattern doesn't work (this course is offered in term 3).
+
+The Unique Course Table exists to handle these kinds of exceptions. It looks something like this:
+| Course #  | Term Offered |
+| --------- | ------------ |
+| CHEM 1051 |      3       |
+| MATH 2000 |      3       |
+| ENGI 1020 |      0       |
+
+In cases where columns in the grade files are labelled by cohort, set the Term Offered to 0. Otherwise, indicate the correct academic term.
+
+The report generator will use this table when determining cohort for a histogram plot. In cases where the cohort shows up funny in the legend (i.e. 2027COHORT, which at the time of writing this Wiki, makes no sense whatsoever), it usually means that the course was not added to this table.
