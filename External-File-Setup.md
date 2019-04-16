@@ -101,6 +101,7 @@ The notation can get tricky when dealing with the Winter and Spring semesters, a
 Some courses have unique term offerings that do not follow standard naming conventions. For example, ENGI **3**424 is offered to students in term 3 of their program. That term can be determined from that first number. However, for courses such as CHEM **1**051, the pattern doesn't work (this course is offered in term 3).
 
 The Unique Course Table exists to handle these kinds of exceptions. It looks something like this:
+
 | Course #  | Term Offered |
 | --------- | ------------ |
 | CHEM 1051 |      3       |
