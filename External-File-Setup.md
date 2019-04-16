@@ -9,7 +9,13 @@ The grade files are Excel spreadsheets with specific naming conventions. The pro
 - They must be Excel files (have .xlsx file extension)
 
 ## Where to Put Them
-The files should be saved in their respective program directories to ensure that the program finds them. For example, ENGI 8640 is a course only taken in Process Engineering, therefore any assessments belonging to this course should be stored in the ENPR folder. In cases where that is not possible (i.e. the data is not separated), they can be put in one of these directories as appropriate:
+The files should be saved in their respective program directories to ensure that the program finds them. For example, ENGI 8640 is a course only taken in Process Engineering, therefore any assessments belonging to this course should be stored in the ENPR folder. In cases where that is not possible (i.e. the data is not separated), they can be put in one of these other directories:
 - Core: A directory for courses that multiple programs take, such as MATH 1001
 - Co-op: A directory specifically for co-op data
 - ECE: A directory specifically for non-separated ECE data
+
+In general, the program file search follows this priority:
+- Program directory (i.e. ENCV, ENCM, etc.)
+- Core
+- Co-op
+- ECE
