@@ -1,12 +1,15 @@
 The project generates reports automatically from files stored outside of it to avoid potential leaks of confidential data. To see the directory setup, review the [brief overview file setup](https://github.com/memorial-ece/CI_ReportGen/wiki/How-it-Works:-a-Brief-Overview#file-setup). This page will focus more on how to set up each file
 
 # The Grade Files
+
+##Naming Conventions
 The grade files are Excel spreadsheets with specific naming conventions. The program will run a search for a file name containing "{Course #} {Assessment Type}," where the course number and assessment type have to be next to each other and the rest is arbitrary. For example, you can add other things to the file name indicating any quirks about it such as "MATH 1001 Grades - ENCV.xlsx" to indicate that the file contains civil grades. The only file naming requirements are:
 - They must start with the course number
 - The assessment type must be directly after the course number
 - They must be Excel files (have .xlsx file extension)
 
-The files should be saved in their respective program directories to ensure that the program finds them. For example, ENGI 8640 is a course only taken in Process Engineering, therefore any assessments belonging to this course should be stored in the ENPR folder. In cases where that is not possible (i.e. the data is not separated), they can be put in one of these directories:
+##Where to Put Them
+The files should be saved in their respective program directories to ensure that the program finds them. For example, ENGI 8640 is a course only taken in Process Engineering, therefore any assessments belonging to this course should be stored in the ENPR folder. In cases where that is not possible (i.e. the data is not separated), they can be put in one of these directories as appropriate:
 - Core: A directory for courses that multiple programs take, such as MATH 1001
 - Co-op: A directory specifically for co-op data
 - ECE: A directory specifically for non-separated ECE data
