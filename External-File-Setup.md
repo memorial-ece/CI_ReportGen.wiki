@@ -1,6 +1,6 @@
 The project generates reports automatically from files stored outside of it to avoid potential leaks of confidential data. To see the directory setup, review the [brief overview file setup](https://github.com/memorial-ece/CI_ReportGen/wiki/How-it-Works:-a-Brief-Overview#file-setup). This page will focus more on how to set up each file and where to put them in the Grades directory.
 
-[[_TOC_]]
+
 
 # The Grade Files
 
