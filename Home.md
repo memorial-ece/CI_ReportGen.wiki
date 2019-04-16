@@ -5,7 +5,7 @@ This wiki will provide information on how to get the project running and documen
 * [[Installation Guide]]
 * [[How it Works: a Brief Overview]]
 * [[External File Setup]]
-  * [[Grade Sheets]]
+  * [The Grade Files](https://github.com/memorial-ece/CI_ReportGen/wiki/External-File-Setup#the-grade-files)
   * [[Indicator Lookup Tables]]
   * [[Unique Courses]]
 * [[Classes and Objects]]
