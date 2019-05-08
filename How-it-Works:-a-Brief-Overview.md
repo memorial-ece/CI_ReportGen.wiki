@@ -48,7 +48,7 @@ The program works based off of the following directory setup:
 ```
 * The `CI_ReportGen` folder is the actual project located here on GitHub
 * The `Grades` folder contains sub-directories by discipline that the program searches when finding grades to plot on a histogram (save for the `Core`, `Co-op` and `ECE` directories, which behave as backup search directories if the program does not find the required grades in the respective discipline directory)
-* The `Indicators` folder contains all of the indicators information that the program needs to auto-generate a histogram. The indicator spreadsheets inside must be kept up to date for accurate generation. They have the following column names:
+* The `Indicators` folder contains all of the indicators information that the program needs to auto-generate a histogram. The indicator spreadsheets inside must be kept up to date for accurate generation. They have the following column names, along with a few others:
   * Graduate Attribute
   * Indicator #
   * Indicator Description
@@ -60,6 +60,7 @@ The program works based off of the following directory setup:
   * Notes
 * The program will save histograms to the `Histograms` folder by the discipline it was parsing at the time
 * The program will auto-detect any missing data, including missing grades or missing bin ranges, and output what it is missing to the files in the 'Missing Data' directory
+* Addition of more columns to the indicator spreadsheets is allowed. The program will only use the ones that it requires
 
 # Running the auto-generator
 
@@ -72,12 +73,12 @@ You can then call it using either `procedures.histogram_by_cohort()` or `histogr
 ## histogram_by_cohort() parameters
 
 The histogram_by_cohort() function has the following parameters:
-* `programs`: A list of programs to process. Defaults to using all programs. Additionally, at the point of writing this page, the argument must be a list, even if you're only using 1 program
+* `programs`: A list of programs to process. Defaults to using all programs.
 * `whitelist`: A dictionary including lists of the only things that should be processed. Options can include, but are not limited to, lists of:
   - courses
   - indicators
   - assessments
-As long as the whitelist key matches closely to the column name in the indicator lookup table, it should be fine
+As long as the whitelist key matches closely to the column name in the indicator table, it should pick it up. For example, if you added a "Term Offered" column, you could use the whitelisting feature to generate a query from it. Additionally, if you are only passing one parameter to query, you do not have to put it in a list; the program will do that for you.
 
 ## histogram_by_cohort() examples
 
@@ -97,6 +98,11 @@ OR
 >> import procedures
 >> procedures.histogram_by_cohort(programs=['ENCM'])
 ```
+OR
+```python
+>> import procedures
+>> procedures.histogram_by_cohort(programs='ENCM')
+```
 
 ### Run the histogram generator across multiple programs:
 ```python
@@ -113,4 +119,10 @@ OR
 ```python
 >> import procedures
 >> procedures.histogram_by_cohort(whitelist={'Graduate Attribute': ['A Knowledge Base for Engineering', 'Problem Analysis']})
+```
+
+### Run the histogram generator using a course filter
+```python
+>> import procedures
+>> procedures.histogram_by_cohort(whitelist={'course': ['ENGI 1030', 'ENGI 1040']})
 ```
