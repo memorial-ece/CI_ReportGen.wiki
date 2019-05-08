@@ -5,6 +5,7 @@ The project generates reports automatically from files stored outside of it to a
 Table of Contents
 * [The Grade Files](#the-grade-files)
   * [Naming Conventions](#naming-conventions)
+    * [Examples](#examples)
   * [Where to Put Them](#where-to-put-them)
   * [What to Put in Them](#what-to-put-in-them)
     * [Example](#example)
