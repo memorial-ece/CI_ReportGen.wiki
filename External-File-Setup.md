@@ -24,6 +24,11 @@ The grade files are Excel spreadsheets with specific naming conventions. The pro
 - The assessment type must be directly after the course number
 - They must be Excel files (have .xlsx file extension)
 
+### Examples
+
+* ENGI 1030 Course Grade - ENCM.xlsx
+* ENGI 1030 Course Grade - ENEL.xlsx
+* MATH 2000 Final Exam.xlsx
 
 ## Where to Put Them
 
