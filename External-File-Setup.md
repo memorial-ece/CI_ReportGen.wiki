@@ -110,7 +110,7 @@ The program uses the indicator data in its lookup tables to generate reports. In
 
 ![alt text](https://raw.githubusercontent.com/memorial-ece/CI_ReportGen/master/wiki-resources/lookup-table-screenshot.png "Indicator Lookup Table Screenshot")
 
-The spreadsheet has the following columns:
+The spreadsheet should have the following columns at minimum, but others can be added:
 
 |Column name | Description |
 | ---------- | ----------- |
@@ -120,7 +120,7 @@ The spreadsheet has the following columns:
 | Course # | The course number, such as ENGI 3891 or ENGI 1010 |
 | Course Title | The full title of the course |
 | Method of Assessment | The name of the assessment tool being used to assess the indicator. Be as specific as possible to avoid any plotting errors |
-| Level | The level of the indicator, being Introduced, Developed or Applied/Advanced |
+| Level | The level of the indicator, being Introduced, Developed or Applied |
 | Bins | The comma-separated tops of the bins. Make sure the bins are numbers as the program can't handle them otherwise |
 | Notes | Any notes about the indicator. Meant for people - the program doesn't use it |
 
