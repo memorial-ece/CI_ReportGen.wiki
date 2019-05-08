@@ -47,7 +47,7 @@ In general, the program file search follows this priority:
 
 ## What to Put in Them
 
-The column names in the files correspond to either [academic year and semester](#academic-year-and-semester-notation-review) (i.e. 201701), academic year (i.e. 2017) or **cohort** (i.e. 2022), depending on the data. A "cohort" is another way of saying a "graduating class." For example, when we talk about the 2022 cohort, we are talking about the graduating class of 2022. The semester in academic year and semester notation labelling is mostly there for organizational purposes, and the program doesn't really use it. Hence, it's not that important.
+The column names in the files usually correspond to either [academic year and semester](#academic-year-and-semester-notation-review) (i.e. 201701), academic year (i.e. 2017) or **cohort** (i.e. 2022), depending on the data. A "cohort" is another way of saying a "graduating class." For example, when we talk about the 2022 cohort, we are talking about the graduating class of 2022. The semester in academic year and semester notation labelling is mostly there for organizational purposes, and the program doesn't really use it. Hence, it's not that important. The program does support custom column labelling (e.g. "Co2021-ECE") but this feature is generally only used in special circumstances.
 
 The grades in the workbooks should be entered as values from 0 to 100, with -1 indicating entries where there is no data available, such as transfer credits or empty values in a prof's workbook. Make sure that the cells in the workbook are number entries as well. The generator will complain if it finds any character cells in the workbooks.
 
@@ -86,7 +86,7 @@ Or like this if the columns are labelled by Cohort:
 |   70   |   -1   |   95   |   65   |
 |   ...  |   ...  |   ...  |   ...  | 
 
-As there is not much difference between academic year labelling and cohort labelling, it helps to add what you are using to the file name. The standard convention so far is to assume everything is based on academic year unless labelled otherwise, or to use judgement. You can also use the [Unique Course Table](#the-unique-course-table) to determine how the grades are organized.
+As there is not much difference between academic year labelling and cohort labelling, it helps to add what you are using to the file name if one of these conventions is used. The standard convention so far is to assume everything is based on academic year, but sometimes you just have to use judgement. You can also use the [Unique Course Table](#the-unique-course-table) to determine how the grades are organized.
 
 Anyways, now that you have the grade file open, you can insert your grades as a new column or append them where appropriate. Be sure that you indicated no data entries as -1 and that the grades are from 0 to 100. The report generator complains when it encounters characters and will plot things strangely if the grades are not in the proper form.
 
