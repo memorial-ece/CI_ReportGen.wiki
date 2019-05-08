@@ -143,4 +143,4 @@ The Unique Course Table exists to handle these kinds of exceptions. It is the Ex
 
 In cases where columns in the grade files are labelled by cohort, set the Term Offered to 0. Otherwise, indicate the correct academic term.
 
-The report generator will use this table when determining cohort for a histogram plot. In cases where the cohort shows up funny in the legend (i.e. 2027COHORT, which at the time of writing this Wiki, makes no sense whatsoever), it usually means that the course was not added to this table.
+The report generator will use this table when determining cohort for a histogram plot. In cases where the cohort shows up funny in the legend (e.g. indicates data for the class of 2027 in 2019), it usually means that the course was not added to this table.
