@@ -112,6 +112,8 @@ The program uses the indicator data in its lookup tables to generate reports. In
 
 The spreadsheet has the following columns:
 
+|Column name | Description |
+| ---------- | ----------- |
 | Graduate Attribute | The Graduate Attribute (or GA) mapping to the indicator in its row |
 | Indicator # | The shorthand notation for the indicator, such as KB.3 or LL.1 |
 | Indicator Description | The description of the indicator |
