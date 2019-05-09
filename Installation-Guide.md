@@ -1,6 +1,6 @@
 # Install Python 3
 
-The project was built on Python 3. The most recent version of Python can be found at [https://www.python.org/downloads/]
+The project was built on Python 3. The most recent version of Python can be found at [[https://www.python.org/downloads/]]
 
 # Dependencies
 
